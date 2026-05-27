@@ -1,5 +1,6 @@
 
 Published at: null
+
 Cover image: https://placehold.co/1200x800?text=THREEJOB+Cover
 Background/Banner: https://placehold.co/1600x900?text=THREEJOB+Background
 Status: In Development
