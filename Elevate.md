@@ -1,7 +1,8 @@
 ## RawProject shape in Markdown
 
 shared:
-- coverImageSrc:https://github.com/user-attachments/assets/deaf2ce6-86b3-406c-b8e4-d80c0a405da4
+- coverImageSrc:<img width="1536" height="1024" alt="image (3)" src="https://github.com/user-attachments/assets/fcf20a7b-b057-40c5-9b9e-91f2e7e848d9" />
+
 - backgroundImage: https://example.com/banner.png
 - status: Live
 
