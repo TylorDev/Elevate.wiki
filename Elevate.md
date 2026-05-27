@@ -13,3 +13,11 @@ sections:
 - locale: en-us
 - summary: English section summary.
 - modalContent: English modal content.
+
+sections:
+- flexDirection: row
+- coverImage: https://example.com/section.png
+- translations:
+- locale: en-us
+- summary: Eeeee  section summary.
+- modalContent: Eeeee modal content.
