@@ -4,7 +4,7 @@ shared:
 - coverImageSrc: https://example.com/cover.png
 - backgroundImage: https://example.com/banner.png
 - status: Live
-- type: Web App
+- type: Desktop
 
 sections:
 - flexDirection: row
