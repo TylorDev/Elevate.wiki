@@ -14,7 +14,6 @@ sections:
 - summary: English section summary.
 - modalContent: English modal content.
 
-sections:
 - flexDirection: row
 - coverImage: https://example.com/section.png
 - translations:
