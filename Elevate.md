@@ -1,33 +1,12 @@
-# THREEJOB project example
-
-This is a development-only example project written in English. It follows the
-current `RawProject` shape used by Admin and the API.
-
-## Ordered fields
-
-Title: Elevate Test Server
-@
-Slug:Elevating
 
 Published at: null
-
-Subtitle: A 3D job discovery platform where candidates explore roles, teams,
-and career paths through interactive visual spaces.
-
 Cover image: https://placehold.co/1200x800?text=THREEJOB+Cover
-
 Background/Banner: https://placehold.co/1600x900?text=THREEJOB+Background
-
 Status: In Development
-
 Type: Web App
 
-Technologies: React, TypeScript, Three.js, Node.js
-
 Buttons:
-
 - Live Preview: https://example.com/threejob
-- Source Code: https://github.com/example/threejob
 - Documentation: https://example.com/threejob/docs
 
 Sections:
