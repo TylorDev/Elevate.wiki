@@ -32,21 +32,21 @@ sections:
 - modalContent: Elevate organizes the music library through a navigable queue panel with tabs for the current queue, playlists, directories, liked songs, and the complete library. Each tab loads only when it becomes active, which helps reduce unnecessary work and keeps the interface responsive. Large lists are handled with virtualization, allowing the user to browse extensive music collections without freezes or heavy loading moments.
 
 - flexDirection: row-reverse
-- coverImage:<img width="1920" height="1040" alt="image" src="https://github.com/user-attachments/assets/b588f2f7-5894-4ba3-98b7-7b0296c6d303" />
+- coverImage:<img width="1920" height="auto" alt="image" src="https://github.com/user-attachments/assets/b588f2f7-5894-4ba3-98b7-7b0296c6d303" />
 - translations:
 - locale: en-us
 - summary: Playlists and directories as flexible playback sources.
 - modalContent: Elevate treats playlists and directories as first-class playback sources. Users can import playlists, browse grouped directories, select a collection, preserve the original order, or start a random playlist or directory. Before playback, sources are validated to make sure they exist and contain tracks, so empty or invalid collections show controlled feedback instead of interrupting the listening experience.
 
 - flexDirection: row
-- coverImage: <img width="1920" height="1040" alt="image" src="https://github.com/user-attachments/assets/3ac82eec-b2d6-486f-8705-f05235f6995a" />
+- coverImage: <img width="1920" height="auto" alt="image" src="https://github.com/user-attachments/assets/3ac82eec-b2d6-486f-8705-f05235f6995a" />
 - translations:
 - locale: en-us
 - summary: Listening telemetry and collection insights.
 - modalContent: Elevate includes statistics and feed views that transform listening activity into useful insights. The app tracks short views, long views, accumulated listening duration, repeats, skips, recent activity, and collection rankings. These metrics help users understand which songs and collections they listen to the most. Rankings are paginated for performance, but playback actions can still load the complete ranking instead of only the visible page.
 
 - flexDirection: row-reverse
-- coverImage:<img width="1920" height="1040" alt="image" src="https://github.com/user-attachments/assets/87b20378-ddea-46f4-a97c-0aa9e6b555b2" />
+- coverImage:<img width="1920" height="auto" alt="image" src="https://github.com/user-attachments/assets/87b20378-ddea-46f4-a97c-0aa9e6b555b2" />
 - translations:
 - locale: en-us
 - summary: Song history, optimized covers, and resilient playback.
