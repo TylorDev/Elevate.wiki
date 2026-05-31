@@ -10,7 +10,7 @@ shared:
 sections:
 
 - flexDirection: row
-- coverImage: Screenshot of the local music player showing the persistent queue, current track artwork, playback controls, and navigation tabs.
+- coverImage: <img width="1920" height="auto" alt="image" src="https://github.com/user-attachments/assets/1e8722d8-395f-4320-af80-3f8b1ede82ff" />
 - translations:
 - locale: en-us
 - summary: Elevate: A local music player focused on performance.
