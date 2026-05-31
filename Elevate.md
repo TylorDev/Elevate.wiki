@@ -24,7 +24,7 @@ sections:
 - modalContent: Elevate includes an immersive graphics engine powered by an audio-reactive Butterchurn visualizer. The visualizer is optimized to avoid unnecessary work: it starts requestAnimationFrame only when audio is playing, stops rendering when audio is paused, and uses ResizeObserver to update canvas dimensions without destroying the visualizer instance. It also supports smooth preset changes and can display the visualizer in Picture-in-Picture mode.
 
 - flexDirection: row
-- coverImage: <img width="1920" height="1040" alt="image" src="https://github.com/user-attachments/assets/c838aaae-c6a3-4b7d-8362-12a5a1c463b8" />
+- coverImage: <img width="1920" height="auto" alt="image" src="https://github.com/user-attachments/assets/c838aaae-c6a3-4b7d-8362-12a5a1c463b8" />
 
 - translations:
 - locale: en-us
