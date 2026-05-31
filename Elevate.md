@@ -17,7 +17,7 @@ sections:
 - modalContent: Elevate is a local music player designed for fast and reliable playback. It focuses on local music libraries, persistent queues, quick actions, and smooth navigation across the current queue, playlists, directories, liked songs, and the full library. The product prioritizes fluid playback so the user can start listening from any source and keep controlling the current track without losing context.
 
 - flexDirection: row-reverse
-- coverImage: Screenshot of the immersive music screen with the Butterchurn visualizer reacting to audio while preset controls remain visible.
+- coverImage: <img width="1920" height="auto" alt="image" src="https://github.com/user-attachments/assets/ba98e891-f8f5-414d-95e5-4089a59faf9a" />
 - translations:
 - locale: en-us
 - summary: Graphics engine with audio-reactive visualizer.
